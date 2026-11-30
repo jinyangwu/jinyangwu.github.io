@@ -211,6 +211,7 @@ Yuhao Shen, Tianyu Liu, Junyi Shen, **<u>Jinyang Wu</u>**, Quan Kong, Li Huan, C
 - Teaching Assistant, Intelligent Speech Processing, undergraduate interdisciplinary innovation training course.
 
 # 🎖 Honors and Awards
+- *2026*: National Scholarship for Doctoral Students (清华大学博士生国家奖学金，Top 1.5%), Ministry of Education of China.
 - *2026*: CIE-Tencent Doctoral Research Incentive Project (中国电子学会-腾讯博士生科研激励计划, 44 Recipients Nationwide, ¥100,000 Grant).
 - *2026*: Outstanding Student Cadre, Tsinghua University.
 - *2026*: Merit Student, Tsinghua University.
