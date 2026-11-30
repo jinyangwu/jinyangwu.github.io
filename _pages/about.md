@@ -234,8 +234,8 @@ Yuhao Shen, Tianyu Liu, Junyi Shen, **<u>Jinyang Wu</u>**, Quan Kong, Li Huan, C
 - ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM).
 
 ### Conference Reviewer
-- **Top-tier ML/AI Conferences**: NeurIPS (2025–2026), ICML (2026), ICLR (2026), AAAI (2026–2027).
-- **Top-tier CV Conferences**: CVPR (2026), ECCV (2026).
+- **Top-tier ML/AI Conferences**: NeurIPS (2025–2026), ICML (2026-2027), ICLR (2026-2027), AAAI (2026–2027).
+- **Top-tier CV Conferences**: CVPR (2026-2027), ECCV (2026).
 - **Top-tier NLP Conferences**: ACL ARR (2026).
 
 # 💬 Invited Talks
