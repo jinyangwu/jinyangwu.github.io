@@ -29,6 +29,7 @@ My research interests focus on **LLM / MLLM reasoning, planning, and agentic rei
 
 <div class="scrollable-area">
   <ul>
+    <li class="news-item"><span class="news-date">2026.12</span><span class="news-body">🎉 Two papers accepted to AAAI 2027. See you in Canada 🇨🇦!</span></li>
     <li class="news-item"><span class="news-date">2026.09</span><span class="news-body">🎉 Two papers accepted to NeurIPS 2026. See you in Sydney 🇦🇺!</span></li>
     <li class="news-item"><span class="news-date">2026.08</span><span class="news-body">🎙️ Invited to give a talk on <a href="https://mp.weixin.qq.com/s/1e7wap7f7d4kim19t_anPQ">Agentic Skill Lifecycle</a> at the MLNLP Community.</span></li>
     <li class="news-item"><span class="news-date">2026.08</span><span class="news-body">🎉 Four papers accepted to EMNLP 2026. See you in Budapest 🇭🇺!</span></li>
