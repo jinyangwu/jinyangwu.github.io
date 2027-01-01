@@ -1,0 +1,62 @@
+<script>
+    $(document).ready(function () {
+        var fallbackScholarData = {
+            citedby: 365,
+            publications: {
+                't8H8Ru0AAAAJ:0EnyYjriUFMC': { num_citations: 9 },
+                't8H8Ru0AAAAJ:ufrVoPGSRksC': { num_citations: 16 },
+                't8H8Ru0AAAAJ:KlAtU1dfN6UC': { num_citations: 1 },
+                't8H8Ru0AAAAJ:dhFuZR0502QC': { num_citations: 5 },
+                't8H8Ru0AAAAJ:4DMP91E08xMC': { num_citations: 0 },
+                't8H8Ru0AAAAJ:kNdYIx-mwKoC': { num_citations: 34 },
+                't8H8Ru0AAAAJ:aqlVkmm33-oC': { num_citations: 75 },
+                't8H8Ru0AAAAJ:d1gkVwhDpl0C': { num_citations: 42 },
+                't8H8Ru0AAAAJ:qjMakFHDy7sC': { num_citations: 33 },
+                't8H8Ru0AAAAJ:roLk4NBRz8UC': { num_citations: 10 },
+                't8H8Ru0AAAAJ:2osOgNQ5qMEC': { num_citations: 30 },
+                't8H8Ru0AAAAJ:ULOm3_A8WrAC': { num_citations: 7 },
+                't8H8Ru0AAAAJ:5nxA0vEk-isC': { num_citations: 4 },
+                't8H8Ru0AAAAJ:YOwf2qJgpHMC': { num_citations: 1 },
+                't8H8Ru0AAAAJ:3fE2CSJIrl8C': { num_citations: 1 },
+                't8H8Ru0AAAAJ:8k81kl-MbHgC': { num_citations: 1 },
+                't8H8Ru0AAAAJ:Se3iqnhoufwC': { num_citations: 2 },
+                't8H8Ru0AAAAJ:UebtZRa9Y70C': { num_citations: 0 },
+                't8H8Ru0AAAAJ:Zph67rFs4hoC': { num_citations: 1 },
+                't8H8Ru0AAAAJ:u-x6o8ySG0sC': { num_citations: 12 },
+                't8H8Ru0AAAAJ:LkGwnXOMwfcC': { num_citations: 4 },
+                't8H8Ru0AAAAJ:MXK_kJrjxJIC': { num_citations: 13 }
+            }
+        };
+
+        function renderScholarData(data) {
+            if (!data) {
+                return;
+            }
+            var totalCitation = data['citedby']
+            var totalCitationEle = document.getElementById('total_cit')
+            if (totalCitationEle) {
+                totalCitationEle.innerHTML = totalCitation;
+            }
+            var citationEles = document.getElementsByClassName('show_paper_citations')
+            Array.prototype.forEach.call(citationEles, element => {
+                var paperId = element.getAttribute('data')
+                if (data['publications'] && data['publications'][paperId]) {
+                    var numCitations = data['publications'][paperId]['num_citations']
+                    var threshold = element.classList.contains('hide-low-citation') ? 9 : 0
+                    element.innerHTML = Number(numCitations) > threshold ? numCitations : '';
+                }
+            });
+        }
+
+        renderScholarData(fallbackScholarData);
+
+        {% if site.google_scholar_stats_use_cdn %}
+        var gsDataBaseUrl = 'https://cdn.jsdelivr.net/gh/{{ site.repository }}@'
+        {% else %}
+        var gsDataBaseUrl = 'https://raw.githubusercontent.com/{{ site.repository }}/'
+        {% endif %}
+        $.getJSON(gsDataBaseUrl + "google-scholar-stats/gs_data.json", function (data) {
+            renderScholarData(data);
+        });
+    })
+</script>
